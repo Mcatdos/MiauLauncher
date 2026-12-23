@@ -1,0 +1,25 @@
+[package]
+name = "miau_core"
+version = "0.1.0"
+edition = "2021"
+description = "Núcleo en Rust de MiauLauncher: modelo, búsqueda, física de animaciones, bloqueo y lector de APKs"
+license = "MIT"
+
+[lib]
+# cdylib -> libmiau_core.so para Android (JNI); rlib -> tests en el PC
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+jni = "0.21"
+argon2 = "0.5"
+rand_core = { version = "0.6", features = ["getrandom"] }  # sal aleatoria del sistema para Argon2
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "unwind"   # necesario para atrapar pánicos antes de cruzar a la JVM
+strip = true
