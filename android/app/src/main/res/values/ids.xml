@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Resortes reutilizables por vista (ver ui/Motion.kt) -->
+    <item name="spring_tx" type="id" />
+    <item name="spring_ty" type="id" />
+    <item name="spring_sx" type="id" />
+    <item name="spring_sy" type="id" />
+    <item name="spring_alpha" type="id" />
+    <item name="spring_rot" type="id" />
+    <item name="spring_other" type="id" />
+    <!-- Identidad de un elemento de la rejilla para animar sus cambios de celda -->
+    <item name="cell_key" type="id" />
+</resources>

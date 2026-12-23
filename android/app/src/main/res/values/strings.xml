@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiauLauncher</string>
+    <string name="settings">Ajustes de MiauLauncher</string>
+    <string name="apk_manager">Gestor de APKs</string>
+    <string name="a11y_label">MiauLauncher: bloqueo reforzado y gestos</string>
+    <string name="a11y_desc">Detecta qué app se abre para pedir huella o contraseña en las apps que bloqueaste, aunque se abran desde notificaciones o recientes. También permite bloquear la pantalla con doble toque. No lee ni guarda el contenido de las apps.</string>
+</resources>
