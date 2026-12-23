@@ -1,0 +1,9 @@
+target/
+build/
+.gradle/
+.kotlin/
+local.properties
+jniLibs/
+.idea/
+# Clave de firma: nunca al repo. Sin ella no se pueden publicar actualizaciones; guárdala aparte.
+*.keystore
